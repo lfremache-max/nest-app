@@ -1,4 +1,4 @@
-export class UpdateUserDto {
+export class UpdateUsuarioDto {
   email?: string;
   name?: string;
 }
